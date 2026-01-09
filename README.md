@@ -1,4 +1,4 @@
-# 🩺 AI Medical Imaging Analysis Agent
+# 🩺 MediScan - AI Medical Imaging Analysis Agent
 
 
 An **Agentic AI** application that acts as a preliminary radiology assistant. It utilizes computer vision and **Google's Gemini latest** model to analyze medical images (X-rays, MRIs, CT scans) and generate structured medical reports. Users can download the analysis as PDF or Word documents.
